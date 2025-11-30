@@ -1,0 +1,9 @@
+git init
+
+git add .
+
+git commit -am first
+
+git remote add origin с
+
+git push origin master
